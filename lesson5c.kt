@@ -13,7 +13,7 @@ fun main(){
 
 class Dog:Animal(){
     fun bark(){
-        println("The dog can bark")
+        println("The dog can is barking")
     }
 
 
